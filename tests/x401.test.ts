@@ -203,6 +203,34 @@ test("a credential_result_uri is dereferenced with the global fetch, not the Pro
   assert.equal(result.error, "invalid_response");
 });
 
+test("a credential_result_uri is fetched without following redirects", async () => {
+  let redirect: RequestRedirect | undefined;
+  const handler = withX401(
+    async () => new Response("granted"),
+    () => optionsFor(memoryStore()),
+  );
+  const artifact = agent.buildResultArtifactReference({
+    credentialResultUri: RESULT_URI,
+  });
+  const response = await withGlobalFetch(
+    async (_input, init) => {
+      redirect = init?.redirect;
+      return new Response(null, {
+        status: 302,
+        headers: { location: "https://elsewhere.example/result" },
+      });
+    },
+    () => handler(requestWith(agent.encodeResultArtifact(artifact))),
+  );
+
+  assert.equal(redirect, "manual");
+  assert.equal(response.status, 400);
+  const result = agent.decodeErrorObject(
+    response.headers.get(HEADER.PROOF_RESULT)!,
+  );
+  assert.equal(result.error, "invalid_response");
+});
+
 test("an expired credential_result_uri is refused without fetching", async () => {
   let fetched = false;
   const handler = withX401(

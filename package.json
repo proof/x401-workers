@@ -48,9 +48,9 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@proof.com/proof-vc-common": "^0.7.0",
-    "@proof.com/proof-vc-server": "^0.7.0",
-    "@proof.com/x401-node": "^0.3.3"
+    "@proof.com/proof-vc-common": "^0.8.0",
+    "@proof.com/proof-vc-server": "^0.8.0",
+    "@proof.com/x401-node": "^0.4.0"
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^5.20261010.1",
