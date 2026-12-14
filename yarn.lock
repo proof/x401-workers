@@ -223,84 +223,89 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@owf/cose@npm:0.7.0":
-  version: 0.7.0
-  resolution: "@owf/cose@npm:0.7.0"
+"@owf/cose@npm:0.9.0":
+  version: 0.9.0
+  resolution: "@owf/cose@npm:0.9.0"
   dependencies:
-    "@owf/identity-common": "npm:0.7.0"
-    cbor-x: "npm:^1.6.8"
+    "@owf/identity-common": "npm:0.9.0"
+    cbor-x: "npm:^1.6.9"
     zod: "npm:^4.6.7"
-    zod-validation-error: "npm:^5.0.0"
-  checksum: 10c0/079e3bcec70381706747dadce5c1ea7c0132d23556ff23aa305d4e0809691b987a2d2dc501c9f5c197637a51e24f83e5d2e20323424da794755b3b39a4508eb4
+  checksum: 10c0/420fdcd7eec5064d36042fbabb38ce3afa3628e978e51bd3fa015f87ba89b71e11509cd8fe8c1871433909f75ed8e343ee850f7954589e50143ef0a01f25896c
   languageName: node
   linkType: hard
 
-"@owf/crypto@npm:^0.7.0":
-  version: 0.7.0
-  resolution: "@owf/crypto@npm:0.7.0"
+"@owf/crypto@npm:^0.9.0":
+  version: 0.9.0
+  resolution: "@owf/crypto@npm:0.9.0"
   dependencies:
     "@noble/hashes": "npm:^2.4.0"
-    "@owf/identity-common": "npm:0.7.0"
-  checksum: 10c0/e7b879ee59560bb4c5c54456dddd24c991028766cc704f4ae26989200ec7756d2e8bddb6a6fecf60a3cc9cfaa4402b3ab381eb257392c213f5d6b28c3eca6325
+    "@owf/identity-common": "npm:0.9.0"
+  checksum: 10c0/ced9488636a7001ee87aa6e70a8a080f731969bc6ff19f48567a40a46b4abced7c1af1a628028f4913d661db1b280d211cb8f81e9166d3ed8eaaa363685632db
   languageName: node
   linkType: hard
 
-"@owf/identity-common@npm:0.7.0, @owf/identity-common@npm:^0.7.0":
-  version: 0.7.0
-  resolution: "@owf/identity-common@npm:0.7.0"
-  checksum: 10c0/fee636a42d5af10a9b3d34ae29932b604a6573af74d1f8e12e27069353d7b268474b5bd069032466a90038adcb286e57baadfc81bfdd3ac31502ae114c19e6f5
-  languageName: node
-  linkType: hard
-
-"@owf/identity-common@npm:^0.6.0":
-  version: 0.6.2
-  resolution: "@owf/identity-common@npm:0.6.2"
-  checksum: 10c0/1d279f5d088fd94ae3c492043674586bf10bd6344bd5a14a3dca7e2b922b45e09fd9ce88a42523e57c164e7a7c3098f9cac4b2e9f5d47d99766d97f0f7fcddc9
-  languageName: node
-  linkType: hard
-
-"@owf/token-status-list@npm:^0.7.0":
-  version: 0.7.0
-  resolution: "@owf/token-status-list@npm:0.7.0"
+"@owf/identity-common@npm:0.9.0, @owf/identity-common@npm:^0.9.0":
+  version: 0.9.0
+  resolution: "@owf/identity-common@npm:0.9.0"
   dependencies:
-    "@owf/cose": "npm:0.7.0"
-    "@owf/identity-common": "npm:0.7.0"
-    cbor-x: "npm:^1.6.8"
+    zod: "npm:^4.6.7"
+  checksum: 10c0/e664c7fe9f22e3837ed75e9786c0076a94cd1846f5a70e80b7f6316bd63912b0a9a90629cdf2880629b72afc39d66bb2a8117ee880893b9ec2e0287e112a34fa
+  languageName: node
+  linkType: hard
+
+"@owf/jose@npm:0.9.0":
+  version: 0.9.0
+  resolution: "@owf/jose@npm:0.9.0"
+  dependencies:
+    "@owf/identity-common": "npm:0.9.0"
+    zod: "npm:^4.6.7"
+  checksum: 10c0/731609224fe4b31cc11c110826b4b21767ce2298a78dfa8337a179cb65948701a33f2b161fe8f97d61511ff50810c562f98e8d45eb5d1d308cf38fcfaad64707
+  languageName: node
+  linkType: hard
+
+"@owf/token-status-list@npm:^0.9.0":
+  version: 0.9.0
+  resolution: "@owf/token-status-list@npm:0.9.0"
+  dependencies:
+    "@owf/cose": "npm:0.9.0"
+    "@owf/identity-common": "npm:0.9.0"
+    "@owf/jose": "npm:0.9.0"
+    cbor-x: "npm:^1.6.9"
     pako: "npm:^3.0.3"
     zod: "npm:^4.6.7"
-  checksum: 10c0/c430d5037378d71281becc56a64a551cdf786460fc9c45345cf3ba963a55f5520326d55ceba2d94d47ffb7fadd69362f660a93f1ee80cbc02c3b8b6951d7c646
+  checksum: 10c0/f9d3f41ab025d463937b122fe58abc05e383f7a278fe6278c93491380ac1b17f5c9d6dda8dd3e534a7c7aefc8b80326b82a25c846105fda9b3a3c266594f200a
   languageName: node
   linkType: hard
 
-"@proof.com/proof-vc-common@npm:0.7.1, @proof.com/proof-vc-common@npm:^0.7.0":
-  version: 0.7.1
-  resolution: "@proof.com/proof-vc-common@npm:0.7.1"
-  checksum: 10c0/edc6c55c9b07d86f39ff44f25a27123e86c962e2b62b6af6904b811f287956878314c35ce9baf55859b3d5c908543aaba2c73228e285bb3603ef2ba120dfc4fd
+"@proof.com/proof-vc-common@npm:0.8.0, @proof.com/proof-vc-common@npm:^0.8.0":
+  version: 0.8.0
+  resolution: "@proof.com/proof-vc-common@npm:0.8.0"
+  checksum: 10c0/82202e7f853fa26b53ba0e37e486dc35f992b485cc0c560a09a61b5e3d738ed63f98a9509ad659609211b4d613a56ed5f13d32ef20053821a08bad3361ba07d7
   languageName: node
   linkType: hard
 
-"@proof.com/proof-vc-server@npm:^0.7.0":
-  version: 0.7.1
-  resolution: "@proof.com/proof-vc-server@npm:0.7.1"
+"@proof.com/proof-vc-server@npm:^0.8.0":
+  version: 0.8.0
+  resolution: "@proof.com/proof-vc-server@npm:0.8.0"
   dependencies:
-    "@owf/crypto": "npm:^0.7.0"
-    "@owf/identity-common": "npm:^0.7.0"
-    "@proof.com/proof-vc-common": "npm:0.7.1"
-    "@sd-jwt/core": "npm:^0.24.3"
-    "@sd-jwt/sd-jwt-vc": "npm:^0.24.3"
-    jose: "npm:^6.2.15"
+    "@owf/crypto": "npm:^0.9.0"
+    "@owf/identity-common": "npm:^0.9.0"
+    "@proof.com/proof-vc-common": "npm:0.8.0"
+    "@sd-jwt/core": "npm:^0.25.1"
+    "@sd-jwt/sd-jwt-vc": "npm:^0.25.1"
+    jose: "npm:^6.2.19"
   bin:
     proof: dist/cli.js
-  checksum: 10c0/d84af8de3c270393b3b5c110214973e19fe9feb38548b2078ce1ec4d47ef0dbae83ec27772f81463ab1c8f8f5ec7e5db7b6dda16c492ea9d5aae5a036ee649cd
+  checksum: 10c0/c4e61c8284f945317ec16609e99b2f9ab680f9ad5397c6396c1ad4cba96275154e104ca0cb702e8c2a5eec4fdefb98248d4999333d5bc8c0c1aaace55bedd6b9
   languageName: node
   linkType: hard
 
-"@proof.com/x401-node@npm:^0.3.3":
-  version: 0.3.4
-  resolution: "@proof.com/x401-node@npm:0.3.4"
+"@proof.com/x401-node@npm:^0.4.0":
+  version: 0.4.0
+  resolution: "@proof.com/x401-node@npm:0.4.0"
   dependencies:
-    "@owf/identity-common": "npm:^0.6.0"
-  checksum: 10c0/e8242a082221c0ac1e5c679ac48bfd71ab143d7959fd618597dfa327661d3b53e4df29220a2803bdf14cea142e95a82d47904f2d363ebf09f4360af8f72d1997
+    "@owf/identity-common": "npm:^0.9.0"
+  checksum: 10c0/25986f6fc714a5f1c7113dc1aac8312e1db4fb8d436dc39573b1613cf2e61f853da2019d5a1ea98d086234e8e3f7e9fba10fa3c5239bdfdee996719638819a36
   languageName: node
   linkType: hard
 
@@ -309,9 +314,9 @@ __metadata:
   resolution: "@proof.com/x401-workers@workspace:."
   dependencies:
     "@cloudflare/workers-types": "npm:^5.20261010.1"
-    "@proof.com/proof-vc-common": "npm:^0.7.0"
-    "@proof.com/proof-vc-server": "npm:^0.7.0"
-    "@proof.com/x401-node": "npm:^0.3.3"
+    "@proof.com/proof-vc-common": "npm:^0.8.0"
+    "@proof.com/proof-vc-server": "npm:^0.8.0"
+    "@proof.com/x401-node": "npm:^0.4.0"
     "@types/node": "npm:^24.13.2"
     eslint: "npm:^10.5.0"
     eslint-plugin-unused-imports: "npm:^4.4.1"
@@ -339,24 +344,24 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@sd-jwt/core@npm:0.24.3, @sd-jwt/core@npm:^0.24.3":
-  version: 0.24.3
-  resolution: "@sd-jwt/core@npm:0.24.3"
+"@sd-jwt/core@npm:0.25.1, @sd-jwt/core@npm:^0.25.1":
+  version: 0.25.1
+  resolution: "@sd-jwt/core@npm:0.25.1"
   dependencies:
-    "@owf/identity-common": "npm:^0.7.0"
-  checksum: 10c0/d79ee923fff2c42b3d20d144b9cce8345b2017d54419f647a32e9800f74778ba104ce4f0f74b74fff30afcf35b51617dabdb2035122b950e333a141942d6f00f
+    "@owf/identity-common": "npm:^0.9.0"
+  checksum: 10c0/540312c92e7576e0277effccfc4423a64ceca0327552797872aed166a4f76d1fbfde11a25b504e280b5c34ea76fc4a08592fd4ffd186357cf2356b16df1e02b0
   languageName: node
   linkType: hard
 
-"@sd-jwt/sd-jwt-vc@npm:^0.24.3":
-  version: 0.24.3
-  resolution: "@sd-jwt/sd-jwt-vc@npm:0.24.3"
+"@sd-jwt/sd-jwt-vc@npm:^0.25.1":
+  version: 0.25.1
+  resolution: "@sd-jwt/sd-jwt-vc@npm:0.25.1"
   dependencies:
-    "@owf/identity-common": "npm:^0.7.0"
-    "@owf/token-status-list": "npm:^0.7.0"
-    "@sd-jwt/core": "npm:0.24.3"
+    "@owf/identity-common": "npm:^0.9.0"
+    "@owf/token-status-list": "npm:^0.9.0"
+    "@sd-jwt/core": "npm:0.25.1"
     zod: "npm:^4.6.7"
-  checksum: 10c0/ab596ee665579aefe1e4f9114fc4fd0f00146c962a6312a4cdfb6eeb5c9884e0265c2265a54679f58df9468d0865be96d76aae35bc903a0253ed2b247e026334
+  checksum: 10c0/99c4596883ef9235bcd7ba10118e8b6fcf3b2ccd82993aa03997484923496d47e50151a71e10f741b9c24ad3f6a23146741e7493a57ebd0a7e9f9cea96e04d6b
   languageName: node
   linkType: hard
 
@@ -626,7 +631,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"cbor-x@npm:^1.6.8":
+"cbor-x@npm:^1.6.9":
   version: 1.6.9
   resolution: "cbor-x@npm:1.6.9"
   dependencies:
@@ -1025,7 +1030,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"jose@npm:^6.2.15, jose@npm:^6.2.4":
+"jose@npm:^6.2.19":
+  version: 6.3.0
+  resolution: "jose@npm:6.3.0"
+  checksum: 10c0/2aee88737a925ca93c96687b3ea6ed17494017c5fc38ead15fa84eaa9db9410aad8236823a6a949dc177bc51c2736a1acb64b47bd57cf6de8d547396f01552a1
+  languageName: node
+  linkType: hard
+
+"jose@npm:^6.2.4":
   version: 6.2.19
   resolution: "jose@npm:6.2.19"
   checksum: 10c0/7ec2af9b20395ab6a8ab0ebfd0d0bbea3c9032f944f4a4bab75892eb9b3ba3425bd0e14a92d21f9cbfc724891b368426bda97565447f806c07baf6448ad0c99c
@@ -1510,15 +1522,6 @@ __metadata:
   version: 0.1.0
   resolution: "yocto-queue@npm:0.1.0"
   checksum: 10c0/dceb44c28578b31641e13695d200d34ec4ab3966a5729814d5445b194933c096b7ced71494ce53a0e8820685d1d010df8b2422e5bf2cdea7e469d97ffbea306f
-  languageName: node
-  linkType: hard
-
-"zod-validation-error@npm:^5.0.0":
-  version: 5.0.0
-  resolution: "zod-validation-error@npm:5.0.0"
-  peerDependencies:
-    zod: ^3.25.0 || ^4.0.0
-  checksum: 10c0/1f137003dad6da34e954e31f270ea8bf2cc6e29dbb9b03858951f6498a7f728b935ca66782514b2fca6485750844cef4633ce1acbd17ad3dde359a2ad6b22973
   languageName: node
   linkType: hard
 

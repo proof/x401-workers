@@ -18,6 +18,7 @@ function invalidResponse(cause: unknown): X401Error {
 async function fetchCredentialResult(uri: string): Promise<unknown> {
   try {
     const response = await fetch(uri, {
+      redirect: "manual",
       signal: AbortSignal.timeout(CREDENTIAL_RESULT_FETCH_TIMEOUT_MS),
     });
     if (!response.ok) {
